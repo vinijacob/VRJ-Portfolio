@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "label": "Navegação principal",
+    "about": "Quem sou eu",
+    "projects": "Projetos",
+    "journey": "Minha caminhada",
+    "contact": "Contato"
+  },
+  "hero": {
+    "role": "Engenheiro de Software",
+    "tagline": "Estudante de Ciência da Computação na UniNorte e estagiário de Testes e Desenvolvimento na Sidia. Construo aplicações web de ponta a ponta, do banco de dados à interface.",
+    "location": "Manaus, AM — Brasil",
+    "downloadCv": "Baixar CV",
+    "viewProjects": "Ver projetos"
+  },
+  "projects": {
+    "subtitle": "Projetos que desenvolvi, do protótipo ao full-stack.",
+    "repository": "Repositório",
+    "demo": "Demo",
+    "stack": "Tecnologias",
+    "moreOnGithub": "Mais projetos no GitHub"
+  },
+  "journey": {
+    "subtitle": "Tudo o que já fiz na programação e na carreira.",
+    "education": "Formação",
+    "work": "Trabalho",
+    "project": "Projeto"
+  },
+  "contact": {
+    "subtitle": "Vamos conversar? Me encontre nestes canais.",
+    "email": "E-mail",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram"
+  },
+  "theme": {
+    "toggle": "Alternar tema claro/escuro"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "carousel": {
+    "label": "Fotos",
+    "previous": "Foto anterior",
+    "next": "Próxima foto",
+    "goTo": "Ir para a foto",
+    "empty": "Fotos em breve"
+  },
+  "meetMe": {
+    "title": "Me conheça",
+    "hobbiesTitle": "Fora do código"
+  },
+  "common": {
+    "opensInNewTab": "(abre em nova aba)",
+    "present": "atual"
+  },
+  "notFound": {
+    "eyebrow": "404 · Erro espaço-temporal",
+    "title": "Esta página se perdeu no Vórtice do Tempo.",
+    "description": "O endereço que você procurou não existe, ou talvez ainda não exista. O tempo não é uma linha reta: é mais como uma grande bola de wibbly-wobbly, timey-wimey… coisas.",
+    "home": "Allons-y! Voltar ao início",
+    "tardisLabel": "Entrar na TARDIS e voltar ao início",
+    "tardisCaption": "Tipo 40, modelo TT. Estacionada aqui temporariamente.",
+    "travelling": "VWORP… VWORP…"
+  }
+}

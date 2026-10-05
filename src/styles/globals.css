@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f3faf4;
+  --surface: #ffffff;
+  --surface-alt: #e3f3e7;
+  --border: #bfe0c8;
+  --foreground: #0b2416;
+  --muted: #4b6b58;
+  --primary: #16a34a;
+  --primary-strong: #15803d;
+  --accent: #84cc16;
+  --ink: #0b2416;
+  --tardis: #1f4f8f;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #07130d;
+  --surface: #0e2318;
+  --surface-alt: #143122;
+  --border: #1f4a33;
+  --foreground: #e6f5ea;
+  --muted: #8fb59d;
+  --primary: #22c55e;
+  --primary-strong: #4ade80;
+  --accent: #a3e635;
+  --ink: #8fb59d;
+  --tardis: #2a5fa8;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-accent: var(--accent);
+  --color-ink: var(--ink);
+  --color-tardis: var(--tardis);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+  --font-display: var(--font-fraunces);
+  --shadow-hard: 4px 4px 0 0 var(--ink);
+  --shadow-hard-sm: 2px 2px 0 0 var(--ink);
+  --animate-dematerialize: dematerialize 3.2s ease-in-out forwards;
+
+  @keyframes dematerialize {
+    0% {
+      opacity: 1;
+    }
+    15% {
+      opacity: 0.35;
+    }
+    30% {
+      opacity: 0.9;
+    }
+    45% {
+      opacity: 0.25;
+    }
+    60% {
+      opacity: 0.7;
+    }
+    75% {
+      opacity: 0.15;
+    }
+    90% {
+      opacity: 0.4;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary-strong);
+  outline-offset: 2px;
+}

@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "label": "Main navigation",
+    "about": "About me",
+    "projects": "Projects",
+    "journey": "My journey",
+    "contact": "Contact"
+  },
+  "hero": {
+    "role": "Software Engineer",
+    "tagline": "Computer Science student at UniNorte and Test & Development intern at Sidia. I build web applications end to end, from the database to the interface.",
+    "location": "Manaus, AM — Brazil",
+    "downloadCv": "Download CV",
+    "viewProjects": "See projects"
+  },
+  "projects": {
+    "subtitle": "Projects I have built, from prototypes to full-stack apps.",
+    "repository": "Repository",
+    "demo": "Demo",
+    "stack": "Technologies",
+    "moreOnGithub": "More projects on GitHub"
+  },
+  "journey": {
+    "subtitle": "Everything I have done in programming and in my career.",
+    "education": "Education",
+    "work": "Work",
+    "project": "Project"
+  },
+  "contact": {
+    "subtitle": "Let's talk? Find me on these channels.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram"
+  },
+  "theme": {
+    "toggle": "Toggle light/dark theme"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "carousel": {
+    "label": "Photos",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "goTo": "Go to photo",
+    "empty": "Photos coming soon"
+  },
+  "meetMe": {
+    "title": "Get to know me",
+    "hobbiesTitle": "Off the clock"
+  },
+  "common": {
+    "opensInNewTab": "(opens in a new tab)",
+    "present": "present"
+  },
+  "notFound": {
+    "eyebrow": "404 · Space-time error",
+    "title": "This page got lost in the Time Vortex.",
+    "description": "The address you were looking for doesn't exist, or maybe it doesn't exist yet. Time isn't a straight line: it's more like a big ball of wibbly-wobbly, timey-wimey… stuff.",
+    "home": "Allons-y! Back to home",
+    "tardisLabel": "Step into the TARDIS and go back home",
+    "tardisCaption": "Type 40, TT capsule. Temporarily parked here.",
+    "travelling": "VWORP… VWORP…"
+  }
+}
