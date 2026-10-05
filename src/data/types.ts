@@ -39,8 +39,8 @@ export type JourneyItem = {
   end?: string;
   title: Localized;
   organization: string;
+  location: Localized;
   description: Localized;
-  tags?: string[];
 };
 
 export type Contact = {

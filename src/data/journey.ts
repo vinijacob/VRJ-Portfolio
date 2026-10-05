@@ -2,42 +2,6 @@ import type { JourneyItem } from "./types";
 
 export const journey: JourneyItem[] = [
   {
-    id: "klf-consultoria",
-    type: "project",
-    start: "2026-09",
-    title: { pt: "Desenvolvedor full-stack", en: "Full-stack developer" },
-    organization: "KLF Consultoria & Treinamento",
-    description: {
-      pt: "Plataforma web para uma empresa de consultoria e treinamento, com site público, avaliações anônimas por QR Code e painel administrativo.",
-      en: "Web platform for a consulting and training company, with a public site, anonymous QR Code evaluations and an admin panel.",
-    },
-    tags: ["Next.js", "TypeScript", ".NET 10", "PostgreSQL"],
-  },
-  {
-    id: "mare",
-    type: "project",
-    start: "2026-09",
-    title: { pt: "Desenvolvedor iOS", en: "iOS developer" },
-    organization: "Maré",
-    description: {
-      pt: "App nativo de diário de humor para iOS, desenvolvido no Xcode para praticar SwiftUI e SwiftData.",
-      en: "Native mood diary app for iOS, built in Xcode to practice SwiftUI and SwiftData.",
-    },
-    tags: ["Swift", "SwiftUI", "SwiftData", "Xcode"],
-  },
-  {
-    id: "cidade-esperta",
-    type: "project",
-    start: "2026-09",
-    title: { pt: "Desenvolvedor mobile", en: "Mobile developer" },
-    organization: "Cidade Esperta",
-    description: {
-      pt: "Projeto de extensão da UniNorte: app educativo que ensina lógica e programação a crianças e adolescentes por meio de desafios.",
-      en: "UniNorte outreach project: an educational app that teaches logic and programming to children and teenagers through challenges.",
-    },
-    tags: ["React Native", "Expo", "TypeScript"],
-  },
-  {
     id: "sidia",
     type: "work",
     start: "2026-06",
@@ -46,36 +10,27 @@ export const journey: JourneyItem[] = [
       en: "Test & Development Intern",
     },
     organization: "Sidia",
+    location: { pt: "Manaus, AM — Brasil", en: "Manaus, AM — Brazil" },
     description: {
-      pt: "Estágio no time QA PL, atuando com testes e desenvolvimento.",
-      en: "Internship on the QA PL team, working on testing and development.",
+      pt: "Meu primeiro emprego na área. Entrei como estagiário em Testes e Desenvolvimento no time QA PL da Sidia, onde estou aprendendo como o software é construído e validado no dia a dia de uma empresa.",
+      en: "My first job in tech. I joined Sidia's QA PL team as a Test & Development intern, where I'm learning how software is built and validated day to day inside a company.",
     },
   },
   {
-    id: "nerd-estranho",
-    type: "project",
-    start: "2025-07",
-    end: "2025-12",
-    title: { pt: "Desenvolvedor full-stack", en: "Full-stack developer" },
-    organization: "Nerd Estranho",
-    description: {
-      pt: "Projeto solo: blog sobre cultura geek desenvolvido de ponta a ponta, do backend em .NET ao frontend em React.",
-      en: "Solo project: a geek culture blog built end to end, from the .NET backend to the React frontend.",
+    id: "valencia-college",
+    type: "education",
+    start: "2023-08",
+    end: "2024-05",
+    title: {
+      pt: "Computer Programming and Analysis",
+      en: "Computer Programming and Analysis",
     },
-    tags: ["React", "C#", ".NET 9", "MySQL"],
-  },
-  {
-    id: "a-pets",
-    type: "project",
-    start: "2025-02",
-    end: "2025-06",
-    title: { pt: "Engenheiro frontend", en: "Frontend engineer" },
-    organization: "A.Pets",
+    organization: "Valencia College",
+    location: { pt: "Orlando, FL — EUA", en: "Orlando, FL — USA" },
     description: {
-      pt: "Protótipo de app mobile para adoção e doação de pets, desenvolvido em equipe com metodologias ágeis. Contribuí no planejamento do produto, na arquitetura e no design de UI/UX.",
-      en: "Mobile app prototype for pet adoption and donation, built as a team using agile methods. I contributed to product planning, architecture and UI/UX design.",
+      pt: "Passei dois semestres em Orlando, nos Estados Unidos, estudando Computer Programming and Analysis no Valencia College. Foi a chance de aprofundar a base em programação e análise de sistemas estudando em inglês, em outro país, com uma rotina e um jeito de aprender bem diferentes do que eu conhecia.",
+      en: "I spent two semesters in Orlando, in the United States, studying Computer Programming and Analysis at Valencia College. It was a chance to deepen my foundation in programming and systems analysis while studying in English, in another country, with a routine and a way of learning quite different from what I knew.",
     },
-    tags: ["Angular", "TypeScript"],
   },
   {
     id: "uninorte",
@@ -86,9 +41,10 @@ export const journey: JourneyItem[] = [
       en: "Bachelor's in Computer Science",
     },
     organization: "UniNorte",
+    location: { pt: "Manaus, AM — Brasil", en: "Manaus, AM — Brazil" },
     description: {
-      pt: "Base em algoritmos, estruturas de dados, engenharia de software, bancos de dados, redes e inteligência artificial, com vários projetos web e mobile em equipe. Conclusão prevista para junho de 2028.",
-      en: "Foundation in algorithms, data structures, software engineering, databases, networks and artificial intelligence, with several team web and mobile projects. Expected to graduate in June 2028.",
+      pt: "Onde tudo começou. Entrei em Ciência da Computação na UniNorte, em Manaus, e foi na faculdade que a programação deixou de ser curiosidade e virou caminho: algoritmos, estruturas de dados, engenharia de software e os primeiros projetos em equipe. Conclusão prevista para junho de 2028.",
+      en: "Where it all began. I started Computer Science at UniNorte, in Manaus, and it was in college that programming went from curiosity to a path: algorithms, data structures, software engineering and my first team projects. Expected to graduate in June 2028.",
     },
   },
 ];

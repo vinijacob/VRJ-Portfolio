@@ -37,16 +37,16 @@ export const facts: Fact[] = [
     id: "education",
     label: { pt: "Formação", en: "Education" },
     value: {
-      pt: "Ciência da Computação — UniNorte, 2022–2028",
-      en: "Computer Science — UniNorte, 2022–2028",
+      pt: "Ciência da Computação — UniNorte, 2022–2028 \nValencia College, 2023–2024",
+      en: "Computer Science — UniNorte, 2022–2028 \nValencia College, 2023–2024",
     },
   },
   {
     id: "stack",
     label: { pt: "Stack", en: "Stack" },
     value: {
-      pt: "React, TypeScript, C#/.NET, Swift/SwiftUI",
-      en: "React, TypeScript, C#/.NET, Swift/SwiftUI",
+      pt: "React, TypeScript, C#/.NET, Swift/SwiftUI, Python/FastApi Node.js, PostgreSQL",
+      en: "React, TypeScript, C#/.NET, Swift/SwiftUI, Python/FastApi Node.js, PostgreSQL",
     },
   },
 ];
@@ -64,8 +64,8 @@ export const hobbies: Hobby[] = [
     id: "movies-series",
     title: { pt: "Filmes e séries", en: "Movies and series" },
     description: {
-      pt: "Sempre com uma lista de coisas para assistir maior do que o tempo livre.",
-      en: "Always with a watchlist longer than my free time.",
+      pt: "Sempre com uma lista de coisas para assistir maior do que o tempo livre. Amo Doctor Who, Star Wars, Marvel e DC.",
+      en: "Always with a watchlist longer than my free time. I love Doctor Who, Star Wars, Marvel and DC.",
     },
   },
   {
@@ -82,6 +82,22 @@ export const hobbies: Hobby[] = [
     description: {
       pt: "Curiosidade por ferramentas novas e por entender como as coisas funcionam por dentro.",
       en: "Curious about new tools and about how things work under the hood.",
+    },
+  },
+  {
+    id: "books",
+    title: { pt: "Livros", en: "Books" },
+    description: {
+      pt: "Leitura constante e aprendizado contínuo.",
+      en: "Constant reading and continuous learning.",
+    },
+  },
+  {
+    id: "writing",
+    title: { pt: "Escrita", en: "Writing" },
+    description: {
+      pt: "Amo criar conteúdo e compartilhar ideias. Não vivo um mês sem escrever os roteiros mais malucos",
+      en: "I love creating content and sharing ideas. I can't live a month without writing the craziest screenplays.",
     },
   },
 ];

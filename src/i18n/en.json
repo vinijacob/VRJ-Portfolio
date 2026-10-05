@@ -18,10 +18,18 @@
     "repository": "Repository",
     "demo": "Demo",
     "stack": "Technologies",
-    "moreOnGithub": "More projects on GitHub"
+    "moreOnGithub": "More projects on GitHub",
+    "searchLabel": "Search projects",
+    "searchPlaceholder": "Search by name, description or technology",
+    "clearSearch": "Clear search",
+    "resultsOne": "1 project found",
+    "resultsMany": "{count} projects found",
+    "noResults": "No projects found. Try another term, like “React” or “Swift”.",
+    "showMore": "View more",
+    "showLess": "View less"
   },
   "journey": {
-    "subtitle": "Everything I have done in programming and in my career.",
+    "subtitle": "The places and moments that brought me here.",
     "education": "Education",
     "work": "Work",
     "project": "Project"

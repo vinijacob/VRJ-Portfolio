@@ -19,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Personal content exception
+
+The MIT License above applies to the source code only. The following files are
+personal content, © 2026 Vinícius Ramos Jacob, all rights reserved, and may not
+be copied, modified or redistributed without prior written permission:
+
+- photographs in public/images/
+- résumés in public/cv/
+- images derived from them in src/app/ (favicon.ico, icon.png, apple-icon.png
+  and opengraph-image.jpg)
