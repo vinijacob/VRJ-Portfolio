@@ -38,6 +38,7 @@ export const projects: Project[] = [
     stack: ["Swift", "SwiftUI", "SwiftData", "Xcode", "iOS"],
     repoUrl: "https://github.com/vinijacob/mare-app",
     start: "2026-09",
+    end: "2026-09",
   },
   {
     id: "cidade-esperta",
@@ -53,6 +54,7 @@ export const projects: Project[] = [
     stack: ["React Native", "Expo", "TypeScript"],
     repoUrl: "https://github.com/vinijacob/CidadeEsperta",
     start: "2026-09",
+    end: "2026-09",
   },
   {
     id: "estudar-ja",

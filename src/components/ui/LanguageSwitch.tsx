@@ -11,7 +11,7 @@ export function LanguageSwitch() {
     <div
       role="group"
       aria-label={t("language.label")}
-      className="flex border border-ink font-mono text-xs"
+      className="flex border border-ink font-mono text-xs shadow-hard-sm"
     >
       {languages.map((option) => (
         <button
@@ -21,9 +21,10 @@ export function LanguageSwitch() {
           aria-pressed={language === option}
           className={cn(
             "px-2.5 py-2 uppercase",
+            option !== languages[0] && "border-l border-ink",
             language === option
               ? "bg-ink text-background"
-              : "bg-surface text-muted hover:text-foreground",
+              : "bg-surface text-foreground hover:bg-surface-alt",
           )}
         >
           {option}

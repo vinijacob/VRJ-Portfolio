@@ -2,13 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { headerControlClassName } from "@/components/ui/headerControlStyles";
 import { navItems } from "@/data/navigation";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { cn } from "@/lib/cn";
-
-function normalizePath(path: string): string {
-  return path.replace(/\/+$/, "") || "/";
-}
+import { normalizePath } from "@/lib/normalizePath";
 
 export function NavLinks() {
   const pathname = normalizePath(usePathname());
@@ -16,19 +14,19 @@ export function NavLinks() {
 
   return (
     <nav aria-label={t("nav.label")}>
-      <ul className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs tracking-[0.12em] uppercase">
-        {navItems.map(({ href, labelKey }) => {
+      <ul className={cn("flex bg-surface", headerControlClassName)}>
+        {navItems.map(({ href, labelKey }, index) => {
           const isActive = pathname === href;
           return (
-            <li key={href}>
+            <li key={href} className={cn(index > 0 && "border-l border-ink")}>
               <Link
                 href={href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "underline-offset-[6px] transition-colors hover:text-foreground",
+                  "block px-3.5 py-2 font-mono text-xs tracking-[0.12em] uppercase transition-colors",
                   isActive
-                    ? "text-foreground underline decoration-2"
-                    : "text-muted",
+                    ? "bg-ink text-background"
+                    : "text-foreground hover:bg-surface-alt",
                 )}
               >
                 {t(labelKey)}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { BackToTop, MAIN_CONTENT_ID } from "@/components/layout/BackToTop";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Providers } from "@/components/layout/Providers";
@@ -49,10 +50,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col font-sans">
         <Providers>
           <Header />
-          <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-12 sm:py-20">
+          <main
+            id={MAIN_CONTENT_ID}
+            tabIndex={-1}
+            className="mx-auto w-full max-w-5xl flex-1 px-4 py-12 outline-none sm:py-20"
+          >
             {children}
           </main>
           <Footer />
+          <BackToTop />
         </Providers>
       </body>
     </html>

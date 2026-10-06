@@ -96,7 +96,7 @@ export const hobbies: Hobby[] = [
     id: "writing",
     title: { pt: "Escrita", en: "Writing" },
     description: {
-      pt: "Amo criar conteúdo e compartilhar ideias. Não vivo um mês sem escrever os roteiros mais malucos",
+      pt: "Amo criar conteúdo e compartilhar ideias. Não vivo um mês sem escrever os roteiros mais malucos.",
       en: "I love creating content and sharing ideas. I can't live a month without writing the craziest screenplays.",
     },
   },

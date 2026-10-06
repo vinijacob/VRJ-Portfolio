@@ -4,7 +4,9 @@
     "about": "Quem sou eu",
     "projects": "Projetos",
     "journey": "Minha caminhada",
-    "contact": "Contato"
+    "contact": "Contato",
+    "menu": "Menu",
+    "closeMenu": "Fechar"
   },
   "hero": {
     "role": "Engenheiro de Software",
@@ -42,7 +44,8 @@
     "instagram": "Instagram"
   },
   "theme": {
-    "toggle": "Alternar tema claro/escuro"
+    "toggle": "Alternar tema claro/escuro",
+    "label": "Tema"
   },
   "language": {
     "label": "Idioma"
@@ -63,7 +66,8 @@
   },
   "common": {
     "opensInNewTab": "(abre em nova aba)",
-    "present": "atual"
+    "present": "atual",
+    "backToTop": "Voltar ao topo"
   },
   "notFound": {
     "eyebrow": "404 · Erro espaço-temporal",

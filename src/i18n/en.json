@@ -4,7 +4,9 @@
     "about": "About me",
     "projects": "Projects",
     "journey": "My journey",
-    "contact": "Contact"
+    "contact": "Contact",
+    "menu": "Menu",
+    "closeMenu": "Close"
   },
   "hero": {
     "role": "Software Engineer",
@@ -42,7 +44,8 @@
     "instagram": "Instagram"
   },
   "theme": {
-    "toggle": "Toggle light/dark theme"
+    "toggle": "Toggle light/dark theme",
+    "label": "Theme"
   },
   "language": {
     "label": "Language"
@@ -63,7 +66,8 @@
   },
   "common": {
     "opensInNewTab": "(opens in a new tab)",
-    "present": "present"
+    "present": "present",
+    "backToTop": "Back to top"
   },
   "notFound": {
     "eyebrow": "404 · Space-time error",
