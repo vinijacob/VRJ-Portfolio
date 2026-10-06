@@ -3,6 +3,7 @@
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { forgetPreference, hasPreferenceConsent } from "@/lib/cookieConsent";
 import { PixelArt } from "./PixelArt";
 
 const SUN = [
@@ -87,6 +88,11 @@ export function ThemeToggle() {
   const hasHydrated = useHasHydrated();
   const isDark = hasHydrated && resolvedTheme === "dark";
 
+  function toggleTheme() {
+    setTheme(isDark ? "light" : "dark");
+    if (!hasPreferenceConsent()) forgetPreference("theme");
+  }
+
   return (
     <button
       type="button"
@@ -94,7 +100,7 @@ export function ThemeToggle() {
       aria-checked={isDark}
       aria-label={t("theme.toggle")}
       title={t("theme.toggle")}
-      onClick={() => setTheme(isDark ? "light" : "dark")}
+      onClick={toggleTheme}
       className="group relative block h-[34px] w-[68px] shrink-0 border border-ink bg-surface-alt shadow-hard-sm transition-[translate,box-shadow] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none motion-reduce:transition-none"
     >
       <PixelArt

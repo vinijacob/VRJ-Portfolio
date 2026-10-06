@@ -51,7 +51,8 @@
     "label": "Idioma"
   },
   "footer": {
-    "rights": "Todos os direitos reservados."
+    "rights": "Todos os direitos reservados.",
+    "cookies": "Política de cookies"
   },
   "carousel": {
     "label": "Fotos",
@@ -63,6 +64,24 @@
   "meetMe": {
     "title": "Me conheça",
     "hobbiesTitle": "Fora do código"
+  },
+  "cookies": {
+    "bannerTitle": "Cookies e preferências",
+    "bannerText": "Este site não usa cookies de rastreamento nem de publicidade. Com sua permissão, ele guarda no seu navegador só o idioma e o tema que você escolher, para lembrá-los na próxima visita.",
+    "learnMore": "Ler a política de cookies",
+    "accept": "Aceitar",
+    "reject": "Recusar",
+    "policyTitle": "Política de cookies",
+    "policySubtitle": "Como este site usa cookies e o armazenamento do seu navegador.",
+    "lastUpdated": "Última atualização:",
+    "storageName": "Nome",
+    "storagePurpose": "Finalidade",
+    "storageCategory": "Tipo",
+    "storageDuration": "Duração",
+    "statusLabel": "Escolha atual:",
+    "statusAccepted": "aceito. Idioma e tema ficam salvos neste navegador.",
+    "statusRejected": "recusado. Idioma e tema valem só durante a visita.",
+    "statusUndecided": "nenhuma ainda."
   },
   "common": {
     "opensInNewTab": "(abre em nova aba)",

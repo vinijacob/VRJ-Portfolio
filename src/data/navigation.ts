@@ -6,3 +6,5 @@ export const navItems: NavItem[] = [
   { href: "/caminhada", labelKey: "nav.journey" },
   { href: "/contato", labelKey: "nav.contact" },
 ];
+
+export const cookiePolicyHref = "/politica-de-cookies";

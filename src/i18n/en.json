@@ -51,7 +51,8 @@
     "label": "Language"
   },
   "footer": {
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "cookies": "Cookie policy"
   },
   "carousel": {
     "label": "Photos",
@@ -63,6 +64,24 @@
   "meetMe": {
     "title": "Get to know me",
     "hobbiesTitle": "Off the clock"
+  },
+  "cookies": {
+    "bannerTitle": "Cookies and preferences",
+    "bannerText": "This site uses no tracking or advertising cookies. With your permission, it only stores the language and theme you choose in your browser, so it remembers them on your next visit.",
+    "learnMore": "Read the cookie policy",
+    "accept": "Accept",
+    "reject": "Decline",
+    "policyTitle": "Cookie policy",
+    "policySubtitle": "How this site uses cookies and your browser's storage.",
+    "lastUpdated": "Last updated:",
+    "storageName": "Name",
+    "storagePurpose": "Purpose",
+    "storageCategory": "Type",
+    "storageDuration": "Duration",
+    "statusLabel": "Current choice:",
+    "statusAccepted": "accepted. Language and theme are saved in this browser.",
+    "statusRejected": "declined. Language and theme only last for this visit.",
+    "statusUndecided": "none yet."
   },
   "common": {
     "opensInNewTab": "(opens in a new tab)",

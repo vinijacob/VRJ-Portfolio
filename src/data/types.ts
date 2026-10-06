@@ -53,3 +53,17 @@ export type NavItem = {
   href: string;
   labelKey: TranslationKey;
 };
+
+export type CookiePolicySection = {
+  id: string;
+  title: Localized;
+  paragraphs: Localized[];
+  widget?: "storageTable" | "consentChoice";
+};
+
+export type StoredPreference = {
+  key: string;
+  purpose: Localized;
+  category: Localized;
+  duration: Localized;
+};

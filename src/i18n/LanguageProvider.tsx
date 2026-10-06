@@ -9,6 +9,7 @@ import {
   useSyncExternalStore,
   type ReactNode,
 } from "react";
+import { hasPreferenceConsent } from "@/lib/cookieConsent";
 import {
   defaultLanguage,
   htmlLangByLanguage,
@@ -53,12 +54,21 @@ function subscribe(listener: () => void): () => void {
   };
 }
 
-function persistLanguage(language: Language): void {
-  sessionLanguage = language;
+function storeLanguage(language: Language): void {
+  if (!hasPreferenceConsent()) return;
   try {
     window.localStorage.setItem(STORAGE_KEY, language);
   } catch {}
+}
+
+function persistLanguage(language: Language): void {
+  sessionLanguage = language;
+  storeLanguage(language);
   listeners.forEach((listener) => listener());
+}
+
+export function storeSessionLanguage(): void {
+  if (sessionLanguage) storeLanguage(sessionLanguage);
 }
 
 type LanguageContextValue = {
