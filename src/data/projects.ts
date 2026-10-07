@@ -92,8 +92,8 @@ export const projects: Project[] = [
     id: "a-pets",
     name: "A.Pets",
     role: {
-      pt: "Engenheiro frontend · projeto em equipe",
-      en: "Frontend engineer · team project",
+      pt: "Engenheiro frontend · projeto acadêmico",
+      en: "Frontend engineer · academic project",
     },
     description: {
       pt: "Protótipo de aplicativo mobile: uma rede social para adoção e doação de pets que conecta usuários a ONGs de proteção animal. Contribuí no planejamento do produto, na arquitetura, na escolha da stack e no apoio ao design de UI/UX.",
