@@ -85,6 +85,7 @@ export const projects: Project[] = [
     },
     stack: ["React", "JavaScript", "C#", ".NET 9", "MySQL"],
     repoUrl: "https://github.com/vinijacob/nerdestranho-blog",
+    demoUrl: "https://nerdestranho.com.br",
     start: "2025-07",
     end: "2025-12",
   },
